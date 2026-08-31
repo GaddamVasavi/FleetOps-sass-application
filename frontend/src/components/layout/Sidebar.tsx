@@ -4,6 +4,7 @@ import { clsx } from 'clsx';
 import {
   LayoutDashboard, Truck, Users, MapPin, Package, Send,
   Warehouse as WhIcon, Fuel, Wrench, DollarSign, Receipt,
+  ShieldCheck, AlertOctagon, BarChart3, HelpCircle,
   Building2, Settings, Route as RouteIcon, Briefcase
 } from 'lucide-react';
 
@@ -22,6 +23,10 @@ export const Sidebar: React.FC = () => {
     { label: 'Maintenance', path: '/maintenance', icon: Wrench },
     { label: 'Expenses', path: '/expenses', icon: DollarSign },
     { label: 'Invoices & Billing', path: '/billing', icon: Receipt },
+    { label: 'Compliance', path: '/compliance', icon: ShieldCheck },
+    { label: 'Incidents', path: '/incidents', icon: AlertOctagon },
+    { label: 'Analytics', path: '/analytics', icon: BarChart3 },
+    { label: 'Support Desk', path: '/support', icon: HelpCircle },
     { label: 'Customers', path: '/customers', icon: Users },
     { label: 'Fleets', path: '/fleets', icon: Truck },
     { label: 'Vehicles', path: '/vehicles', icon: Truck },

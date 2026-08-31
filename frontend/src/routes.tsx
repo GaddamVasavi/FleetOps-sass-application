@@ -18,6 +18,10 @@ import { FuelManagementPage } from './pages/fuel/FuelManagementPage';
 import { MaintenanceDashboardPage } from './pages/maintenance/MaintenanceDashboardPage';
 import { ExpenseListPage } from './pages/expenses/ExpenseListPage';
 import { InvoiceListPage } from './pages/billing/InvoiceListPage';
+import { ComplianceDashboardPage } from './pages/compliance/ComplianceDashboardPage';
+import { IncidentListPage } from './pages/incidents/IncidentListPage';
+import { EnterpriseAnalyticsPage } from './pages/analytics/EnterpriseAnalyticsPage';
+import { SupportTicketListPage } from './pages/support/SupportTicketListPage';
 import { UserListPage } from './pages/users/UserListPage';
 import { OrganizationProfilePage } from './pages/tenant/OrganizationProfilePage';
 import { FleetListPage } from './pages/fleet/FleetListPage';
@@ -46,6 +50,10 @@ export const AppRoutes: React.FC = () => {
         <Route path="/maintenance" element={<MaintenanceDashboardPage />} />
         <Route path="/expenses" element={<ExpenseListPage />} />
         <Route path="/billing" element={<InvoiceListPage />} />
+        <Route path="/compliance" element={<ComplianceDashboardPage />} />
+        <Route path="/incidents" element={<IncidentListPage />} />
+        <Route path="/analytics" element={<EnterpriseAnalyticsPage />} />
+        <Route path="/support" element={<SupportTicketListPage />} />
         <Route path="/customers" element={<CustomerListPage />} />
         <Route path="/users" element={<UserListPage />} />
         <Route path="/organization" element={<OrganizationProfilePage />} />
