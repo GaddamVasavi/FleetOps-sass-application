@@ -1,0 +1,35 @@
+import React from 'react';
+import { Routes, Route, Navigate } from 'react-router-dom';
+import { AuthLayout } from './components/layout/AuthLayout';
+import { DashboardLayout } from './components/layout/DashboardLayout';
+import { LoginPage } from './pages/auth/LoginPage';
+import { RegisterPage } from './pages/auth/RegisterPage';
+import { TenantAdminDashboard } from './pages/dashboard/TenantAdminDashboard';
+import { UserListPage } from './pages/users/UserListPage';
+import { OrganizationProfilePage } from './pages/tenant/OrganizationProfilePage';
+import { FleetListPage } from './pages/fleet/FleetListPage';
+import { VehicleListPage } from './pages/fleet/VehicleListPage';
+import { DriverListPage } from './pages/fleet/DriverListPage';
+
+export const AppRoutes: React.FC = () => {
+  return (
+    <Routes>
+      <Route element={<AuthLayout />}>
+        <Route path="/login" element={<LoginPage />} />
+        <Route path="/register" element={<RegisterPage />} />
+      </Route>
+
+      <Route element={<DashboardLayout />}>
+        <Route path="/dashboard" element={<TenantAdminDashboard />} />
+        <Route path="/users" element={<UserListPage />} />
+        <Route path="/organization" element={<OrganizationProfilePage />} />
+        <Route path="/fleets" element={<FleetListPage />} />
+        <Route path="/vehicles" element={<VehicleListPage />} />
+        <Route path="/drivers" element={<DriverListPage />} />
+        <Route path="/settings" element={<OrganizationProfilePage />} />
+      </Route>
+
+      <Route path="*" element={<Navigate to="/dashboard" replace />} />
+    </Routes>
+  );
+};
