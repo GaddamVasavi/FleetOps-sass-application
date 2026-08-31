@@ -1,15 +1,21 @@
-target/
-!.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
-.idea
-*.iml
-.vscode/
+# Environment variables
+.env
+.env.*
+!.env.example
+!example.env
+
+# Dependencies & Build artifacts
 node_modules/
+target/
 dist/
-dist-ssr/
-*.local
-.npm
+build/
+*.jar
+*.war
+
+# Logs & Temporary
 *.log
 .DS_Store
 Thumbs.db
+.idea/
+.vscode/
+*.iml
