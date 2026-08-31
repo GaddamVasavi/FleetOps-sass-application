@@ -1,0 +1,42 @@
+import { AssignmentsEntity } from '../features/assignments/types/assignmentsTypes';
+
+export const mockAssignmentsList: AssignmentsEntity[] = [
+  {
+    id: 'assignments-uuid-001',
+    tenantId: '11111111-1111-1111-1111-111111111111',
+    name: 'Primary Assignment Alpha',
+    code: 'ASS-001',
+    status: 'ACTIVE',
+    description: 'Enterprise production grade Assignment entity for regional operations.',
+    createdAt: '2026-08-01T10:00:00Z',
+    updatedAt: '2026-08-28T15:30:00Z',
+    createdBy: 'system_admin',
+    updatedBy: 'system_admin',
+    isDeleted: false,
+  },
+  {
+    id: 'assignments-uuid-002',
+    tenantId: '11111111-1111-1111-1111-111111111111',
+    name: 'Secondary Assignment Beta',
+    code: 'ASS-002',
+    status: 'ACTIVE',
+    description: 'Auxiliary backup Assignment node for high-demand routing periods.',
+    createdAt: '2026-08-05T12:00:00Z',
+    updatedAt: '2026-08-29T09:15:00Z',
+    createdBy: 'dispatcher_user',
+    updatedBy: 'dispatcher_user',
+    isDeleted: false,
+  },
+  {
+    id: 'assignments-uuid-003',
+    tenantId: '11111111-1111-1111-1111-111111111111',
+    name: 'Express Assignment Gamma',
+    code: 'ASS-003',
+    status: 'PENDING',
+    description: 'Newly provisioned Assignment pending final management compliance sign-off.',
+    createdAt: '2026-08-25T14:20:00Z',
+    updatedAt: '2026-08-25T14:20:00Z',
+    createdBy: 'compliance_officer',
+    isDeleted: false,
+  },
+];

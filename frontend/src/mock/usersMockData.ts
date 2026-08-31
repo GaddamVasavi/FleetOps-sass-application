@@ -1,0 +1,42 @@
+import { UsersEntity } from '../features/users/types/usersTypes';
+
+export const mockUsersList: UsersEntity[] = [
+  {
+    id: 'users-uuid-001',
+    tenantId: '11111111-1111-1111-1111-111111111111',
+    name: 'Primary User Alpha',
+    code: 'USE-001',
+    status: 'ACTIVE',
+    description: 'Enterprise production grade User entity for regional operations.',
+    createdAt: '2026-08-01T10:00:00Z',
+    updatedAt: '2026-08-28T15:30:00Z',
+    createdBy: 'system_admin',
+    updatedBy: 'system_admin',
+    isDeleted: false,
+  },
+  {
+    id: 'users-uuid-002',
+    tenantId: '11111111-1111-1111-1111-111111111111',
+    name: 'Secondary User Beta',
+    code: 'USE-002',
+    status: 'ACTIVE',
+    description: 'Auxiliary backup User node for high-demand routing periods.',
+    createdAt: '2026-08-05T12:00:00Z',
+    updatedAt: '2026-08-29T09:15:00Z',
+    createdBy: 'dispatcher_user',
+    updatedBy: 'dispatcher_user',
+    isDeleted: false,
+  },
+  {
+    id: 'users-uuid-003',
+    tenantId: '11111111-1111-1111-1111-111111111111',
+    name: 'Express User Gamma',
+    code: 'USE-003',
+    status: 'PENDING',
+    description: 'Newly provisioned User pending final management compliance sign-off.',
+    createdAt: '2026-08-25T14:20:00Z',
+    updatedAt: '2026-08-25T14:20:00Z',
+    createdBy: 'compliance_officer',
+    isDeleted: false,
+  },
+];

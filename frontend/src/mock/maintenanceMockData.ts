@@ -1,0 +1,42 @@
+import { MaintenanceEntity } from '../features/maintenance/types/maintenanceTypes';
+
+export const mockMaintenanceList: MaintenanceEntity[] = [
+  {
+    id: 'maintenance-uuid-001',
+    tenantId: '11111111-1111-1111-1111-111111111111',
+    name: 'Primary Maintenance Alpha',
+    code: 'MAI-001',
+    status: 'ACTIVE',
+    description: 'Enterprise production grade Maintenance entity for regional operations.',
+    createdAt: '2026-08-01T10:00:00Z',
+    updatedAt: '2026-08-28T15:30:00Z',
+    createdBy: 'system_admin',
+    updatedBy: 'system_admin',
+    isDeleted: false,
+  },
+  {
+    id: 'maintenance-uuid-002',
+    tenantId: '11111111-1111-1111-1111-111111111111',
+    name: 'Secondary Maintenance Beta',
+    code: 'MAI-002',
+    status: 'ACTIVE',
+    description: 'Auxiliary backup Maintenance node for high-demand routing periods.',
+    createdAt: '2026-08-05T12:00:00Z',
+    updatedAt: '2026-08-29T09:15:00Z',
+    createdBy: 'dispatcher_user',
+    updatedBy: 'dispatcher_user',
+    isDeleted: false,
+  },
+  {
+    id: 'maintenance-uuid-003',
+    tenantId: '11111111-1111-1111-1111-111111111111',
+    name: 'Express Maintenance Gamma',
+    code: 'MAI-003',
+    status: 'PENDING',
+    description: 'Newly provisioned Maintenance pending final management compliance sign-off.',
+    createdAt: '2026-08-25T14:20:00Z',
+    updatedAt: '2026-08-25T14:20:00Z',
+    createdBy: 'compliance_officer',
+    isDeleted: false,
+  },
+];

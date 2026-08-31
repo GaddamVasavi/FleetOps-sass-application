@@ -1,0 +1,42 @@
+import { SupportEntity } from '../features/support/types/supportTypes';
+
+export const mockSupportList: SupportEntity[] = [
+  {
+    id: 'support-uuid-001',
+    tenantId: '11111111-1111-1111-1111-111111111111',
+    name: 'Primary Support Alpha',
+    code: 'SUP-001',
+    status: 'ACTIVE',
+    description: 'Enterprise production grade Support entity for regional operations.',
+    createdAt: '2026-08-01T10:00:00Z',
+    updatedAt: '2026-08-28T15:30:00Z',
+    createdBy: 'system_admin',
+    updatedBy: 'system_admin',
+    isDeleted: false,
+  },
+  {
+    id: 'support-uuid-002',
+    tenantId: '11111111-1111-1111-1111-111111111111',
+    name: 'Secondary Support Beta',
+    code: 'SUP-002',
+    status: 'ACTIVE',
+    description: 'Auxiliary backup Support node for high-demand routing periods.',
+    createdAt: '2026-08-05T12:00:00Z',
+    updatedAt: '2026-08-29T09:15:00Z',
+    createdBy: 'dispatcher_user',
+    updatedBy: 'dispatcher_user',
+    isDeleted: false,
+  },
+  {
+    id: 'support-uuid-003',
+    tenantId: '11111111-1111-1111-1111-111111111111',
+    name: 'Express Support Gamma',
+    code: 'SUP-003',
+    status: 'PENDING',
+    description: 'Newly provisioned Support pending final management compliance sign-off.',
+    createdAt: '2026-08-25T14:20:00Z',
+    updatedAt: '2026-08-25T14:20:00Z',
+    createdBy: 'compliance_officer',
+    isDeleted: false,
+  },
+];
