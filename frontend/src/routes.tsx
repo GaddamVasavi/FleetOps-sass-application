@@ -5,6 +5,13 @@ import { DashboardLayout } from './components/layout/DashboardLayout';
 import { LoginPage } from './pages/auth/LoginPage';
 import { RegisterPage } from './pages/auth/RegisterPage';
 import { TenantAdminDashboard } from './pages/dashboard/TenantAdminDashboard';
+import { LiveTrackingPage } from './pages/tracking/LiveTrackingPage';
+import { DispatchCockpitPage } from './pages/dispatch/DispatchCockpitPage';
+import { TripListPage } from './pages/trips/TripListPage';
+import { RouteListPage } from './pages/routes/RouteListPage';
+import { OrderListPage } from './pages/orders/OrderListPage';
+import { ShipmentListPage } from './pages/shipments/ShipmentListPage';
+import { CustomerListPage } from './pages/customers/CustomerListPage';
 import { UserListPage } from './pages/users/UserListPage';
 import { OrganizationProfilePage } from './pages/tenant/OrganizationProfilePage';
 import { FleetListPage } from './pages/fleet/FleetListPage';
@@ -21,6 +28,13 @@ export const AppRoutes: React.FC = () => {
 
       <Route element={<DashboardLayout />}>
         <Route path="/dashboard" element={<TenantAdminDashboard />} />
+        <Route path="/tracking" element={<LiveTrackingPage />} />
+        <Route path="/dispatch" element={<DispatchCockpitPage />} />
+        <Route path="/trips" element={<TripListPage />} />
+        <Route path="/routes" element={<RouteListPage />} />
+        <Route path="/orders" element={<OrderListPage />} />
+        <Route path="/shipments" element={<ShipmentListPage />} />
+        <Route path="/customers" element={<CustomerListPage />} />
         <Route path="/users" element={<UserListPage />} />
         <Route path="/organization" element={<OrganizationProfilePage />} />
         <Route path="/fleets" element={<FleetListPage />} />

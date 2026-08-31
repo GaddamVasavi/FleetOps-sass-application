@@ -2,18 +2,21 @@ import React from 'react';
 import { NavLink } from 'react-router-dom';
 import { clsx } from 'clsx';
 import {
-  LayoutDashboard, Truck, Users, MapPin, Package, Warehouse,
-  Wrench, Fuel, DollarSign, ShieldCheck, AlertTriangle, FileText,
-  BarChart3, Settings, HelpCircle, Building2
+  LayoutDashboard, Truck, Users, MapPin, Package, Send,
+  Building2, Settings, Route as RouteIcon, Briefcase
 } from 'lucide-react';
-import { useAuth } from '../../hooks/useAuth';
 
 export const Sidebar: React.FC = () => {
-  const { isSuperAdmin } = useAuth();
-
   const navItems = [
     { label: 'Dashboard', path: '/dashboard', icon: LayoutDashboard },
-    { label: 'Fleet & Assets', path: '/fleets', icon: Truck },
+    { label: 'Live Tracking', path: '/tracking', icon: MapPin },
+    { label: 'Dispatch Cockpit', path: '/dispatch', icon: Send },
+    { label: 'Trips', path: '/trips', icon: RouteIcon },
+    { label: 'Routes', path: '/routes', icon: MapPin },
+    { label: 'Orders', path: '/orders', icon: Briefcase },
+    { label: 'Shipments', path: '/shipments', icon: Package },
+    { label: 'Customers', path: '/customers', icon: Users },
+    { label: 'Fleets', path: '/fleets', icon: Truck },
     { label: 'Vehicles', path: '/vehicles', icon: Truck },
     { label: 'Drivers', path: '/drivers', icon: Users },
     { label: 'Users & Teams', path: '/users', icon: Users },
@@ -42,7 +45,7 @@ export const Sidebar: React.FC = () => {
               to={item.path}
               className={({ isActive }) =>
                 clsx(
-                  'flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors',
+                  'flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium transition-colors',
                   isActive
                     ? 'bg-blue-600 text-white font-semibold'
                     : 'text-slate-400 hover:text-white hover:bg-slate-800/60'
@@ -55,13 +58,6 @@ export const Sidebar: React.FC = () => {
           );
         })}
       </nav>
-
-      <div className="p-4 border-t border-slate-800">
-        <div className="flex items-center gap-3 px-3 py-2 bg-slate-800/40 rounded-lg text-xs text-slate-400">
-          <ShieldCheck className="w-4 h-4 text-emerald-400" />
-          <span>Tenant Isolated Mode</span>
-        </div>
-      </div>
     </aside>
   );
 };
