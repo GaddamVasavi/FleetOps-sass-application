@@ -3,6 +3,7 @@ import { NavLink } from 'react-router-dom';
 import { clsx } from 'clsx';
 import {
   LayoutDashboard, Truck, Users, MapPin, Package, Send,
+  Warehouse as WhIcon, Fuel, Wrench, DollarSign, Receipt,
   Building2, Settings, Route as RouteIcon, Briefcase
 } from 'lucide-react';
 
@@ -15,13 +16,18 @@ export const Sidebar: React.FC = () => {
     { label: 'Routes', path: '/routes', icon: MapPin },
     { label: 'Orders', path: '/orders', icon: Briefcase },
     { label: 'Shipments', path: '/shipments', icon: Package },
+    { label: 'Warehouses', path: '/warehouses', icon: WhIcon },
+    { label: 'Inventory', path: '/inventory', icon: Package },
+    { label: 'Fuel Management', path: '/fuel', icon: Fuel },
+    { label: 'Maintenance', path: '/maintenance', icon: Wrench },
+    { label: 'Expenses', path: '/expenses', icon: DollarSign },
+    { label: 'Invoices & Billing', path: '/billing', icon: Receipt },
     { label: 'Customers', path: '/customers', icon: Users },
     { label: 'Fleets', path: '/fleets', icon: Truck },
     { label: 'Vehicles', path: '/vehicles', icon: Truck },
     { label: 'Drivers', path: '/drivers', icon: Users },
     { label: 'Users & Teams', path: '/users', icon: Users },
     { label: 'Organization', path: '/organization', icon: Building2 },
-    { label: 'Settings', path: '/settings', icon: Settings },
   ];
 
   return (
